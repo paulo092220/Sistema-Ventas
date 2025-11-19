@@ -1,0 +1,5 @@
+{
+  "name": "Punto de Venta Abarrotes Pro",
+  "description": "Un sistema de punto de venta completo para gestionar tiendas de abarrotes. Incluye gestión de inventario, ventas, roles de usuario, reportes y un dashboard de estadísticas.",
+  "requestFramePermissions": []
+}
